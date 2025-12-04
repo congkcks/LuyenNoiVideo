@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "LuyenNgheVideo.Controllers.HomeController",
+    "Method": "GetSentencesByLesson",
+    "RelativePath": "api/Home/lessons/{lessonId}/sentences",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lessonId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LuyenNgheVideo.Controllers.HomeController",
+    "Method": "GetTopics",
+    "RelativePath": "api/Home/topics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LuyenNgheVideo.Controllers.HomeController",
+    "Method": "GetLessonsByTopic",
+    "RelativePath": "api/Home/topics/{topicId}/lessons",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "topicId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

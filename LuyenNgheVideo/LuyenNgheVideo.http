@@ -1,0 +1,6 @@
+@LuyenNgheVideo_HostAddress = http://localhost:5095
+
+GET {{LuyenNgheVideo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
